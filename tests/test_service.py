@@ -7,3 +7,7 @@ def test_calculate_booking_cost_for_two_hours():
 
 def test_calculate_booking_cost_for_zero_hours():
     assert calculate_booking_cost(0) == 0
+
+
+def test_calculate_booking_cost_for_negative_hours():
+    assert calculate_booking_cost(-2) == 0
