@@ -5,6 +5,10 @@ def test_calculate_booking_cost_for_two_hours():
     assert calculate_booking_cost(2) == 400
 
 
+def test_calculate_booking_cost_for_one_hours():
+    assert calculate_booking_cost(1) == 200
+
+
 def test_calculate_booking_cost_for_zero_hours():
     assert calculate_booking_cost(0) == 0
 
